@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<!-- saved from url=(0031)http://127.0.0.1:5500/aqib.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    line-height:1.6;
+}
+
+/* Navbar */
+
+header{
+    background:#222;
+    color:#fff;
+    padding:15px 0;
+}
+
+nav{
+    width:80%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+/* Home */
+
+.home{
+    height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#f4f4f4;
+    text-align:center;
+}
+
+.home h1 span{
+    color:#0077ff;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:15px;
+    padding:10px 20px;
+    background:#0077ff;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+/* Sections */
+
+section{
+    padding:60px 20px;
+    text-align:center;
+}
+
+.about{
+    background:#fff;
+}
+
+.skills{
+    background:#f4f4f4;
+}
+
+.skill-list{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    margin-top:20px;
+}
+
+.skill{
+    background:#0077ff;
+    color:white;
+    padding:10px 20px;
+    margin:10px;
+    border-radius:5px;
+}
+
+/* Projects */
+
+.projects{
+    background:#fff;
+}
+
+.project-container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.project-card{
+    background:#f4f4f4;
+    padding:20px;
+    margin:15px;
+    width:250px;
+    border-radius:10px;
+}
+
+/* Contact */
+
+.contact{
+    background:#f4f4f4;
+}
+
+/* Footer */
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<nav>
+<h2>MyPortfolio</h2>
+
+<ul>
+<li><a href="http://127.0.0.1:5500/aqib.html#home">Home</a></li>
+<li><a href="http://127.0.0.1:5500/aqib.html#about">About</a></li>
+<li><a href="http://127.0.0.1:5500/aqib.html#skills">Skills</a></li>
+<li><a href="http://127.0.0.1:5500/aqib.html#projects">Projects</a></li>
+<li><a href="http://127.0.0.1:5500/aqib.html#contact">Contact</a></li>
+</ul>
+
+</nav>
+</header>
+
+<section id="home" class="home">
+
+<div>
+<h1>Hello, I'm <span>Your Name</span></h1>
+<p>A Web Developer</p>
+<a href="http://127.0.0.1:5500/aqib.html#contact" class="btn">Hire Me</a>
+</div>
+
+</section>
+
+<section id="about" class="about">
+
+<h2>About Me</h2>
+
+<p>
+I am a passionate web developer who loves creating modern and responsive websites.
+I enjoy learning new technologies and improving my coding skills.
+</p>
+
+</section>
+
+<section id="skills" class="skills">
+
+<h2>My Skills</h2>
+
+<div class="skill-list">
+
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+<div class="skill">Responsive Design</div>
+
+</div>
+
+</section>
+
+<section id="projects" class="projects">
+
+<h2>Projects</h2>
+
+<div class="project-container">
+
+<div class="project-card">
+<h3>Portfolio Website</h3>
+<p>A personal portfolio website using HTML and CSS.</p>
+</div>
+
+<div class="project-card">
+<h3>Landing Page</h3>
+<p>A responsive landing page design.</p>
+</div>
+
+<div class="project-card">
+<h3>Blog Website</h3>
+<p>A simple blog layout design.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" class="contact">
+
+<h2>Contact Me</h2>
+<p>Email: your@email.com</p>
+
+</section>
+
+<footer>
+<p>© 2026 Your Name | All Rights Reserved</p>
+</footer>
+
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+</body></html>
